@@ -48,20 +48,7 @@ git clone https://github.com/Titan-Dynamics/TitanLRS-Backpack.git
 
 This reveals the **LOCAL** tab needed for building from custom repositories.
 
-### Step 3: Flash the Main ELRS Firmware
-
-1. In ExpressLRS Configurator, select **LOCAL** from the top tabs
-2. Click **Choose Folder** and navigate to your cloned `TitanLRS` folder
-3. **Important**: Select the `TitanLRS/src` subfolder (not the root folder)
-4. Select your **Target** from the dropdowns
-5. Configure your usual ELRS options:
-   - Enter your **Binding Phrase**
-   - Set **Regulatory Domain** as appropriate
-   - Configure any other options as needed
-6. Select your **Flashing Method** (USB, WiFi, or ETX Passthrough depending on your hardware)
-7. Click **BUILD** or **FLASH** depending on your flashing method
-
-### Step 4: Flash the Backpack Firmware
+### Step 3: Flash the Backpack Firmware
 
 1. In ExpressLRS Configurator, select **Backpack** from the left-hand menu
 2. Select the **LOCAL** tab
@@ -73,6 +60,19 @@ This reveals the **LOCAL** tab needed for building from custom repositories.
    - Optionally enter Home WiFi details for STA mode
 7. Select your **Flashing Method**
 8. Click **BUILD** or **FLASH** depending on your flashing method
+
+### Step 4: Flash the Main ELRS Firmware
+
+1. In ExpressLRS Configurator, select **LOCAL** from the top tabs
+2. Click **Choose Folder** and navigate to your cloned `TitanLRS` folder
+3. **Important**: Select the `TitanLRS/src` subfolder (not the root folder)
+4. Select your **Target** from the dropdowns
+5. Configure your usual ELRS options:
+   - Enter your **Binding Phrase**
+   - Set **Regulatory Domain** as appropriate
+   - Configure any other options as needed
+6. Select your **Flashing Method** (USB, WiFi, or ETX Passthrough depending on your hardware)
+7. Click **BUILD** or **FLASH** depending on your flashing method
 
 ### Important:
 
