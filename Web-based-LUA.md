@@ -109,7 +109,7 @@ The TitanLRS Backpack web interface includes several tabs:
 
 This is the primary interface for configuring your ELRS system, replacing the need for LUA scripts.
 
-<img width="1901" height="1027" alt="parameters-tab-v2" src="https://github.com/user-attachments/assets/2142fec6-6175-45f5-b92c-5afafacd5581" />
+<img alt="parameters-tab-v2" src="https://github.com/user-attachments/assets/2142fec6-6175-45f5-b92c-5afafacd5581" />
 
 #### Scanning for Devices
 
