@@ -109,7 +109,7 @@ The TitanLRS Backpack web interface includes several tabs:
 
 This is the primary interface for configuring your ELRS system, replacing the need for LUA scripts.
 
-![Parameters Tab](images/parameters-tab-v2.png)
+<img width="1901" height="1027" alt="parameters-tab-v2" src="https://github.com/user-attachments/assets/2142fec6-6175-45f5-b92c-5afafacd5581" />
 
 #### Scanning for Devices
 
@@ -145,7 +145,7 @@ If a TX module is selected, two status indicators will be shown below the module
 
 The Network tab allows you to configure WiFi settings for the Backpack.
 
-![Network Tab](images/network-tab-v2.png)
+<img width="1595" height="481" alt="network-tab-v2" src="https://github.com/user-attachments/assets/2db3b8b3-ba95-4311-a2ee-d6c36a2e8a14" />
 
 #### Access Point SSID
 
