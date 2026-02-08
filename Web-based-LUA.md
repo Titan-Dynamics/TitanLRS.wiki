@@ -28,51 +28,10 @@ Additionally, the **Custom SSID** feature allows you to set a custom WiFi access
 
 ## Flashing the TitanLRS Firmware
 
-The TitanLRS repositories are forks of the upstream ExpressLRS projects. Because they are not the official upstream, you must use the **LOCAL** tab in the ExpressLRS Configurator to build and flash from these repositories.
+The TitanLRS repositories are flashed using the Titan Web Flasher. See https://github.com/Titan-Dynamics/titan-web-flasher/wiki/Using-the-Titan-Web-Flasher for instructions of how to use the web flasher.
 
-### Step 1: Clone the Repositories
-
-Open a terminal and clone both repositories to your local machine:
-
-```bash
-git clone https://github.com/Titan-Dynamics/TitanLRS.git
-git clone https://github.com/Titan-Dynamics/TitanLRS-Backpack.git
-```
-
-### Step 2: Enable Expert Mode in ExpressLRS Configurator
-
-1. Open the **ExpressLRS Configurator**
-2. Click the **Settings** item in the left-hand menu
-3. Enable **Expert Mode**
-4. Click back to the **Configurator** item in the left-hand menu
-
-This reveals the **LOCAL** tab needed for building from custom repositories.
-
-### Step 3: Flash the Backpack Firmware
-
-1. In ExpressLRS Configurator, select **Backpack** from the left-hand menu
-2. Select the **LOCAL** tab
-3. Click **Choose Folder** and navigate to your cloned `TitanLRS-Backpack` folder
-4. Select the root folder (not a subfolder for Backpack)
-5. Select your **Target**
-6. Configure options:
-   - Enter your **Binding Phrase** (should match the main firmware)
-   - Optionally enter Home WiFi details for STA mode
-7. Select your **Flashing Method**
-8. Click **BUILD** or **FLASH** depending on your flashing method
-
-### Step 4: Flash the Main ELRS Firmware
-
-1. In ExpressLRS Configurator, select **LOCAL** from the top tabs
-2. Click **Choose Folder** and navigate to your cloned `TitanLRS` folder
-3. **Important**: Select the `TitanLRS/src` subfolder (not the root folder)
-4. Select your **Target** from the dropdowns
-5. Configure your usual ELRS options:
-   - Enter your **Binding Phrase**
-   - Set **Regulatory Domain** as appropriate
-   - Configure any other options as needed
-6. Select your **Flashing Method** (USB, WiFi, or ETX Passthrough depending on your hardware)
-7. Click **BUILD** or **FLASH** depending on your flashing method
+For the main firmware, selected version `4.0.0-TD` (or later, if available).
+For the Backpack firmware, select version `1.6.0-TD`  (or later, if available).
 
 ### Important:
 
